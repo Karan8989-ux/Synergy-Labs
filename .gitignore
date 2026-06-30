@@ -1,0 +1,17 @@
+# Environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Virtual environments
+**/.venv/
+**/venv/
+
+# Python cache
+**/__pycache__/
+**/*.py[cod]
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db

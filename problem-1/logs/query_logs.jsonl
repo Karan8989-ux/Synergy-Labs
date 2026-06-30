@@ -1,0 +1,13 @@
+{"timestamp": 1782823267.3709803, "question": "what is s&ul", "latency_ms": 1180.2929000041331, "chunk_count": 0, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782823288.8244762, "question": "s&ul stands for", "latency_ms": 18.399399996269494, "chunk_count": 0, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782823468.3919134, "question": "what is problem 1", "latency_ms": 56.4680999959819, "chunk_count": 0, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782823691.860732, "question": "test question", "latency_ms": 1138.3528000005754, "chunk_count": 0, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782823962.412761, "question": "what is  Cost-Efficient RAG Application", "latency_ms": 64.19830000231741, "chunk_count": 2, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782824022.256242, "question": "What is LLM-as-Judge Evaluation Pipeline", "latency_ms": 20.219099998939782, "chunk_count": 4, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782824153.069712, "question": "what is problem statement", "latency_ms": 19.24180000060005, "chunk_count": 0, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782824160.1152492, "question": "What is a problem statement", "latency_ms": 16.47149999917019, "chunk_count": 0, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782824181.4282682, "question": "problem statement", "latency_ms": 12.674600002355874, "chunk_count": 1, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782824201.7489135, "question": "Cognivore Labs", "latency_ms": 17.22860000154469, "chunk_count": 2, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782824238.874576, "question": "What Makes Cognivore Labs Different?", "latency_ms": 18.360800000664312, "chunk_count": 3, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782824645.8440716, "question": "what is LLM-as-Judge Evaluation Pipeline", "latency_ms": 91.40889999980573, "chunk_count": 6, "token_usage": {"input_tokens": 0, "output_tokens": 0}}
+{"timestamp": 1782824652.8239682, "question": "what is LLM-as-Judge Evaluation Pipeline", "latency_ms": 18.423699999402743, "chunk_count": 1, "token_usage": {"input_tokens": 0, "output_tokens": 0}}

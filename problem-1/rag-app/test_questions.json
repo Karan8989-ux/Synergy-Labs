@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What do solar photovoltaic systems convert sunlight into?",
+    "expected_answer": "Solar photovoltaic systems convert sunlight directly into electricity.",
+    "relevant_chunk_ids": ["chunk_915a8677b880413ed246715f"]
+  },
+  {
+    "question": "When does solar power output usually peak according to the corpus?",
+    "expected_answer": "Solar power output usually peaks around midday when irradiance is highest.",
+    "relevant_chunk_ids": ["chunk_915a8677b880413ed246715f"]
+  },
+  {
+    "question": "How much annual yield improvement can single-axis trackers provide?",
+    "expected_answer": "Single-axis trackers can improve annual yield by about 15 to 25 percent.",
+    "relevant_chunk_ids": ["chunk_915a8677b880413ed246715f"]
+  },
+  {
+    "question": "What is a key operational challenge for solar generation?",
+    "expected_answer": "A key challenge is intermittency due to cloud cover and nighttime conditions.",
+    "relevant_chunk_ids": ["chunk_915a8677b880413ed246715f"]
+  },
+  {
+    "question": "Why can solar have low operating costs after installation?",
+    "expected_answer": "Solar can have low operating costs because sunlight is free and maintenance is relatively predictable.",
+    "relevant_chunk_ids": ["chunk_915a8677b880413ed246715f"]
+  },
+  {
+    "question": "How do modern wind turbines generate electricity?",
+    "expected_answer": "They convert kinetic energy from moving air into rotational mechanical energy and then electrical energy through a generator.",
+    "relevant_chunk_ids": ["chunk_ec8436d505ffce67f362046f"]
+  },
+  {
+    "question": "Which usually has lower installation cost, onshore or offshore wind?",
+    "expected_answer": "Onshore wind farms usually have lower installation cost than offshore projects.",
+    "relevant_chunk_ids": ["chunk_ec8436d505ffce67f362046f"]
+  },
+  {
+    "question": "What advantage does offshore wind often have?",
+    "expected_answer": "Offshore wind often has stronger and more consistent wind speeds.",
+    "relevant_chunk_ids": ["chunk_ec8436d505ffce67f362046f"]
+  },
+  {
+    "question": "What is a typical cut-in wind speed range for utility turbines?",
+    "expected_answer": "A typical cut-in wind speed is around 3 to 4 meters per second.",
+    "relevant_chunk_ids": ["chunk_ec8436d505ffce67f362046f"]
+  },
+  {
+    "question": "Near what wind speed do turbines usually reach rated power?",
+    "expected_answer": "Turbines usually reach rated power near 12 to 15 meters per second.",
+    "relevant_chunk_ids": ["chunk_ec8436d505ffce67f362046f"]
+  },
+  {
+    "question": "What battery duration is described as a common use case?",
+    "expected_answer": "Four-hour duration storage is described as a common use case.",
+    "relevant_chunk_ids": ["chunk_f56be70827c7f910b8459aa8"]
+  },
+  {
+    "question": "What evening grid issue can four-hour batteries help reduce?",
+    "expected_answer": "They can help reduce evening peak demand.",
+    "relevant_chunk_ids": ["chunk_f56be70827c7f910b8459aa8"]
+  },
+  {
+    "question": "What round-trip efficiency range is listed for lithium-ion systems?",
+    "expected_answer": "The round-trip efficiency range is often 85 to 92 percent.",
+    "relevant_chunk_ids": ["chunk_f56be70827c7f910b8459aa8"]
+  },
+  {
+    "question": "Beyond shifting energy, what grid service can batteries provide quickly?",
+    "expected_answer": "Battery systems can provide fast frequency response and reserve services.",
+    "relevant_chunk_ids": ["chunk_f56be70827c7f910b8459aa8"]
+  },
+  {
+    "question": "What do PTC and ITC do for renewable projects?",
+    "expected_answer": "They lower effective project costs and improve project economics.",
+    "relevant_chunk_ids": ["chunk_bd52c6888d642a18a05e0233"]
+  },
+  {
+    "question": "What is the purpose of renewable portfolio standards?",
+    "expected_answer": "RPS policies require electricity suppliers to source a target share of electricity from renewables by a deadline.",
+    "relevant_chunk_ids": ["chunk_bd52c6888d642a18a05e0233"]
+  },
+  {
+    "question": "How does long-term policy certainty affect financing?",
+    "expected_answer": "Long-term policy certainty can lower financing costs by reducing cash-flow risk for developers and lenders.",
+    "relevant_chunk_ids": ["chunk_bd52c6888d642a18a05e0233"]
+  },
+  {
+    "question": "Name two non-tax policy areas that are important for clean energy deployment.",
+    "expected_answer": "Interconnection queue reform and transmission expansion are important for clean energy deployment.",
+    "relevant_chunk_ids": ["chunk_bd52c6888d642a18a05e0233"]
+  }
+]

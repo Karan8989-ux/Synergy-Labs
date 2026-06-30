@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Env & secrets
+.env
+
+# Data artifacts
+data/chroma/
+logs/*.jsonl
+evaluation_results.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

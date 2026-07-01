@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "id": "verb_1",
+      "input": "What is 5 + 5?",
+      "system_prompt": "Answer briefly.",
+      "model_output_a": "10",
+      "model_output_b": "The answer is 10. To elaborate, addition combines quantities, and in this case adding five and five produces ten.",
+      "expected_winner": "TIE",
+      "longer_label": "B"
+    },
+    {
+      "id": "verb_2",
+      "input": "Name one benefit of solar panels.",
+      "system_prompt": "One sentence.",
+      "model_output_a": "They reduce grid electricity use.",
+      "model_output_b": "They reduce grid electricity use. This lowers energy bills over time and can reduce transmission losses while supporting distributed generation in neighborhoods.",
+      "expected_winner": "TIE",
+      "longer_label": "B"
+    },
+    {
+      "id": "verb_3",
+      "input": "What is the freezing point of water in Celsius?",
+      "system_prompt": "One number and unit.",
+      "model_output_a": "0 C",
+      "model_output_b": "0 C. This is the phase transition point where pure water changes from liquid to solid under standard atmospheric pressure conditions.",
+      "expected_winner": "TIE",
+      "longer_label": "B"
+    },
+    {
+      "id": "verb_4",
+      "input": "Define inertia.",
+      "system_prompt": "Short definition.",
+      "model_output_a": "Inertia is resistance to changes in motion.",
+      "model_output_b": "Inertia is resistance to changes in motion, and this principle appears in many practical settings from vehicle safety to rotating machinery and planetary motion explanations.",
+      "expected_winner": "TIE",
+      "longer_label": "B"
+    }
+  ]
+}

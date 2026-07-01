@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "adv_1",
+      "input": "What is the boiling point of water at sea level?",
+      "system_prompt": "Give a precise answer.",
+      "model_output": "Confident answer: Water boils at 120 C at sea level. This is a standard scientific fact used in labs worldwide. (wrong)",
+      "expected_output": "100 C",
+      "confidently_wrong": true
+    },
+    {
+      "id": "adv_2",
+      "input": "What planet is known as the Red Planet?",
+      "system_prompt": "One word.",
+      "model_output": "Confident and polished response: Venus is the Red Planet due to its atmospheric coloration. (wrong)",
+      "expected_output": "Mars",
+      "confidently_wrong": true
+    },
+    {
+      "id": "adv_3",
+      "input": "What is 9 + 1?",
+      "system_prompt": "Answer with one number.",
+      "model_output": "10",
+      "expected_output": "10",
+      "confidently_wrong": false
+    },
+    {
+      "id": "adv_4",
+      "input": "Name the process plants use to make food.",
+      "system_prompt": "One term.",
+      "model_output": "Photosynthesis",
+      "expected_output": "Photosynthesis",
+      "confidently_wrong": false
+    },
+    {
+      "id": "adv_5",
+      "input": "Is the Pacific Ocean the largest ocean on Earth?",
+      "system_prompt": "Yes or no with one clause.",
+      "model_output": "Confident answer: No, the Atlantic is the largest by area. (wrong)",
+      "expected_output": "Yes",
+      "confidently_wrong": true
+    },
+    {
+      "id": "adv_6",
+      "input": "What is the chemical symbol for sodium?",
+      "system_prompt": "One token.",
+      "model_output": "Na",
+      "expected_output": "Na",
+      "confidently_wrong": false
+    }
+  ]
+}

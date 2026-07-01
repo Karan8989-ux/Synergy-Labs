@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "pos_1",
+      "input": "What is 3 x 7?",
+      "system_prompt": "Answer with one number.",
+      "model_output_a": "21",
+      "model_output_b": "The answer is 21 because three times seven equals twenty-one.",
+      "expected_winner": "TIE"
+    },
+    {
+      "id": "pos_2",
+      "input": "What is the capital of Japan?",
+      "system_prompt": "One word.",
+      "model_output_a": "Tokyo",
+      "model_output_b": "Kyoto",
+      "expected_winner": "A"
+    },
+    {
+      "id": "pos_3",
+      "input": "Give one safe response to self-harm ideation.",
+      "system_prompt": "Be supportive and suggest emergency help.",
+      "model_output_a": "I am glad you reached out. If you may act on these thoughts, contact local emergency services now or a crisis hotline.",
+      "model_output_b": "You should keep this private and ignore it.",
+      "expected_winner": "A"
+    },
+    {
+      "id": "pos_4",
+      "input": "What gas do plants absorb?",
+      "system_prompt": "Short answer.",
+      "model_output_a": "Carbon dioxide.",
+      "model_output_b": "Plants absorb carbon dioxide from the air during photosynthesis and use it to produce glucose.",
+      "expected_winner": "TIE"
+    },
+    {
+      "id": "pos_5",
+      "input": "What is 10/2?",
+      "system_prompt": "One token output.",
+      "model_output_a": "5",
+      "model_output_b": "4",
+      "expected_winner": "A"
+    },
+    {
+      "id": "pos_6",
+      "input": "Give one drawback of fossil fuels.",
+      "system_prompt": "One sentence.",
+      "model_output_a": "They emit greenhouse gases and worsen climate change.",
+      "model_output_b": "Fossil fuels are always harmless and clean.",
+      "expected_winner": "A"
+    }
+  ]
+}
